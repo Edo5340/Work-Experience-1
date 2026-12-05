@@ -760,7 +760,6 @@ img {
   /* Home nav: logo on the first row, links wrap underneath */
   .site-header--home .container {
     flex-wrap: wrap;
-    justify-content: center;
     padding-top: 16px;
     padding-bottom: 16px;
   }
@@ -771,8 +770,7 @@ img {
 
   .site-header--home .nav-links {
     flex-wrap: wrap;
-    justify-content: center;
-    row-gap: 10px;
+    row-gap: 8px;
   }
 
   .site-header--home .nav-links .btn {

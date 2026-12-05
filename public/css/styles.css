@@ -757,7 +757,6 @@ img {
 }
 
 @media (max-width: 980px) {
-  /* Home nav: logo on the first row, links wrap underneath */
   .site-header--home .container {
     flex-wrap: wrap;
     padding-top: 16px;
@@ -777,7 +776,6 @@ img {
     margin-left: 0;
   }
 
-  /* Hero: stack into a column with the image on top */
   .hero-inner {
     flex-direction: column;
     align-items: stretch;
